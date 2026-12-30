@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+.venv-1/
+.venv-airflow/
+.venv-dbt/
+
+# Large datasets
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# dbt generated files
+target/
+dbt_packages/

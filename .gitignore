@@ -1,0 +1,39 @@
+# Python virtual environments
+.venv/
+.venv-1/
+.venv-airflow/
+.venv-dbt/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS files
+.DS_Store
+# Large datasets
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# Logs
+logs/
+*.log
+
+# Airflow generated files
+airflow/logs/
+airflow/__pycache__/
+
+# dbt generated files
+target/
+dbt_packages/
